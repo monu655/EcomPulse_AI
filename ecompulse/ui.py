@@ -49,8 +49,9 @@ def inject_css():
         --shadow:{t['shadow']}; }}
 html, body, [class*="css"], .stApp, .stMarkdown, button, input, textarea, select {{ font-family:'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif !important; }}
 .stApp {{ background: var(--bg); color: var(--text); }}
-[data-testid="stHeader"] {{ background: transparent; height: 0; }}
-[data-testid="stToolbar"], [data-testid="stDecoration"], footer, #MainMenu {{ display:none !important; }}
+[data-testid="stHeader"] {{ background: transparent; }}
+[data-testid="stSidebarCollapsedControl"], [data-testid="stExpandSidebarButton"], [data-testid="stSidebarCollapseButton"] {{ display:flex !important; visibility:visible !important; opacity:1 !important; }}
+[data-testid="stDecoration"], [data-testid="stAppDeployButton"], [data-testid="stMainMenu"], footer, #MainMenu {{ display:none !important; }}
 .block-container {{ padding-top: 1.4rem; padding-bottom: 3rem; max-width: 1480px; }}
 h1,h2,h3,h4,h5,p,li,span,label,div {{ color: inherit; }}
 h1 {{ font-size: 1.55rem !important; font-weight: 700 !important; letter-spacing:-.02em; margin-bottom:.1rem; }}
