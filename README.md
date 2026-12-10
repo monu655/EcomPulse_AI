@@ -2,6 +2,11 @@
 
 A complete analytics demo (Streamlit + SQLite + pandas + scikit-learn + Plotly) built for a Data Analyst portfolio/interview.
 
+## Live demo
+**https://ecompulseai-cxsvhrb524dqqc6secon7c.streamlit.app/**
+
+The app may sleep when idle; the first load can take 20-30 seconds while the synthetic database rebuilds.
+
 > **All data is synthetic.** It models a fictional US retailer of school, office and warehouse supplies. It is not from Amazon or any real company. Marketing data is *simulated*, and every page says so.
 
 ## Modules
@@ -46,7 +51,7 @@ python -m pytest -q
 Planted scenarios in the data: Search budget cut (Oct-Nov 2026) and a Packaging & Shipping stock shortage (Nov 2026) - the assistant finds them from the data.
 
 ## Docs
-`docs/DATA_DICTIONARY.md`, `docs/ARCHITECTURE.md`, `docs/METHODS.md`, `docs/POWERBI.md`, `sql/schema.sql`. Sample datasets: `data/raw` (with defects) and `data/processed` (clean).
+`docs/DATA_DICTIONARY.md`, `docs/ARCHITECTURE.md`, `docs/METHODS.md`, `docs/POWERBI.md`, `sql/schema.sql`. Sample datasets (raw with injected defects, and cleaned) are generated into `data/raw` and `data/processed` on first run.
 
 ## Limitations
 Synthetic data; forecasts and churn scores are estimates; rule-based hypotheses are not proven causes.
