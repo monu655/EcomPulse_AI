@@ -61,7 +61,18 @@ def main():
         st.stop()
 
     with st.sidebar:
-        st.markdown('<div class="ep-brand"><div class="ep-logo">E</div><div><b>EcomPulse AI</b><small>E-commerce analytics</small></div></div>', unsafe_allow_html=True)
+        st.markdown(
+            '<div class="ep-brand">'
+            '<svg class="ep-logo" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-label="EcomPulse AI logo">'
+            '<defs><linearGradient id="epg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f8cf0"/><stop offset="1" stop-color="#6a4ce2"/></linearGradient></defs>'
+            '<rect width="40" height="40" rx="11" fill="url(#epg)"/>'
+            '<rect x="9" y="24" width="4.5" height="8" rx="1.5" fill="#fff" opacity=".55"/>'
+            '<rect x="17.75" y="19" width="4.5" height="13" rx="1.5" fill="#fff" opacity=".75"/>'
+            '<rect x="26.5" y="13" width="4.5" height="19" rx="1.5" fill="#fff"/>'
+            '<polyline points="6,21 13,21 16,12 21,27 25,16 28,21 34,21" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>'
+            '</svg>'
+            '<div class="ep-wm"><span class="ep-name">Ecom<em>Pulse</em><i>AI</i></span><small>E-commerce analytics</small></div>'
+            '</div>', unsafe_allow_html=True)
         page = st.radio("Navigation", list(PAGES), label_visibility="collapsed", key="nav")
         f = state.sidebar_filters(fact, dims)
         st.markdown('<div class="ep-side-h">Appearance</div>', unsafe_allow_html=True)

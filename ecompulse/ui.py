@@ -127,9 +127,13 @@ span[data-baseweb="tag"] span {{ color: var(--primary) !important; }}
 .ep-empty {{ text-align:center; padding: 46px 20px; background: var(--surface); border:1px dashed var(--border); border-radius:14px; }}
 .ep-empty h3 {{ margin:.2rem 0 .3rem; }}
 .ep-empty p {{ color: var(--text3); margin:0; }}
-.ep-brand {{ display:flex; align-items:center; gap:10px; padding: 2px 6px 12px; }}
-.ep-logo {{ width:32px; height:32px; border-radius:9px; background: linear-gradient(135deg,#257de0,#6a4ce2); display:flex; align-items:center; justify-content:center; color:#fff !important; font-weight:800; font-size:.95rem; }}
-.ep-brand b {{ font-size:1.02rem; letter-spacing:-.01em; }} .ep-brand small {{ display:block; color: var(--text3); font-size:.68rem; margin-top:-2px; }}
+.ep-brand {{ display:flex; align-items:center; gap:11px; margin: -3.5rem 0 14px 0; padding: 0 2px; position:relative; z-index:1; width: calc(100% - 44px); }}
+.ep-logo {{ width:40px; height:40px; flex:none; filter: drop-shadow(0 3px 8px rgba(80,90,230,.35)); }}
+.ep-wm {{ line-height:1.1; min-width:0; }}
+.ep-name {{ font-size:1.18rem; font-weight:800; letter-spacing:-.025em; color: var(--text); white-space:nowrap; }}
+.ep-name em {{ font-style:normal; background: linear-gradient(90deg,#2f8cf0,#6a4ce2); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent; }}
+.ep-name i {{ font-style:normal; font-size:.6rem; font-weight:800; letter-spacing:.04em; color:#fff; -webkit-text-fill-color:#fff; background: linear-gradient(135deg,#2f8cf0,#6a4ce2); padding: 2px 5px; border-radius:5px; margin-left:5px; vertical-align: .22em; }}
+.ep-wm small {{ display:block; color: var(--text3); font-size:.68rem; margin-top:3px; letter-spacing:.01em; }}
 .ep-side-h {{ font-size:.68rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color: var(--text3); margin: 14px 0 4px 4px; }}
 .ep-insight {{ border-left: 3px solid var(--primary); background: var(--surface); border-radius: 0 10px 10px 0; padding: 10px 14px; margin: 6px 0; border-top:1px solid var(--border); border-right:1px solid var(--border); border-bottom:1px solid var(--border); font-size:.9rem; }}
 .ep-insight b {{ color: var(--text); }}
